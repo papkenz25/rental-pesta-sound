@@ -18,6 +18,14 @@ window.RENTAL_CONFIG = {
 
   // Slug usaha di tabel Supabase `usaha` untuk tiap usaha lokal.
   // Harus sama dengan slug di supabase/seed.sql.
+  // UUID usaha di tabel Supabase `usaha` (dari seed.sql). Dipakai untuk
+  // memetakan katalog online & mengirim pesanan, karena tabel `usaha`
+  // sengaja tidak bisa dibaca publik (RLS). UUID bukan rahasia.
+  USAHA_TENANT_ID: {
+    makassar: "11111111-1111-4111-8111-111111111111",
+    gowa: "22222222-2222-4222-8222-222222222222",
+  },
+
   USAHA_SLUG: {
     makassar: "berkah-pesta-makassar",
     gowa: "gowa-event-rental",
